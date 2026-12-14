@@ -460,7 +460,7 @@ This toolkit is maintained and improved through practical estimating use and use
 
 - **Questions & workflow fit:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a technical bug:** [Open the product issue form](https://github.com/HyVoid/commercial-plumbing-estimating/issues/new/choose) (please include the workbook/tool version, affected tab or workflow area, expected vs. actual result, and reproducible steps)
+- **Report a technical bug:** [Open the product issue form](https://github.com/HyVoid/commercial-plumbing-estimating/issues/new?template=bug-report.yml) (please include the workbook/tool version, affected tab or workflow area, expected vs. actual result, and reproducible steps)
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy reminder: Use synthetic takeoff lines and fictitious commercial assumptions only. Do not submit live tender packages, building plans, customer or site identifiers, subcontractor quotes, supplier pricing, raw workbooks, or screenshots containing confidential commercial data in public GitHub issues or discussions.*
