@@ -483,7 +483,7 @@ If this estimating workbook covers your preconstruction and bidding stage, these
 - **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers once a project moves into execution planning.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast field crew demand and staffing gaps across a 12-month horizon when awarded project dates shift and overlap.
 - **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Track actual project labor cost allocation, time drift, and margin performance across active project portfolios.
-- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Consolidate payroll spending, contracted hours, overtime ratios, and workforce utilization across departments.
+- **[workforce-payroll-planning-](https://github.com/HyVoid/workforce-payroll-planning-)** — Consolidate payroll spending, contracted hours, overtime ratios, and workforce utilization across departments.
 
 ---
 
